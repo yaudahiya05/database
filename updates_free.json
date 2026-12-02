@@ -38,12 +38,12 @@
       "path": "plugins/games/suit.js"
     }
   ],
-  "version": "1.1.6",
-  "zip_url": "https://rcoiororkzleeavmsewe.supabase.co/storage/v1/object/public/updates/updates_free.zip?t=1796200473258",
-  "zip_date": 1796200473258,
+  "version": "1.1.7",
+  "zip_url": "https://rcoiororkzleeavmsewe.supabase.co/storage/v1/object/public/updates/updates_free.zip?t=1796200572243",
+  "zip_date": 1796200572243,
   "file_date": 1796200500882,
   "exclude_dev": true,
-  "release_notes": "Pada pembaruan kali ini, kami menghadirkan perbaikan khusus untuk mengatasi kendala terputusnya koneksi saat pairing dengan pesan `[CLOSE] Reason: Method Not Allowed` pada bot Lulli versi free.\n\n*🔧 Perbaikan Utama:*\n- Mengatasi error *Method Not Allowed* yang muncul sesaat setelah kode pairing ditampilkan, meskipun dependensi WhatsApp socket sudah diperbarui atau versi di konfigurasi sudah diubah.\n- Menyesuaikan alur pembaruan otomatis dan sinkronisasi koneksi agar bot tetap stabil saat proses masuk maupun saat menerima pembaruan sistem berikutnya.\n\n*📌 Langkah Setelah Update:*\n- Pastikan bot melakukan restart setelah proses pembaruan selesai agar perubahan sistem langsung aktif.\n- Jika sebelumnya sesi sudah sempat bermasalah saat pairing, lakukan pairing ulang setelah bot kembali berjalan normal.\n\n💡 *Catatan:* Pembaruan ini difokuskan untuk menjaga stabilitas koneksi pairing pada pengguna versi free. Silakan lanjutkan proses pairing kembali dan pantau log konsol apabila masih menemui kendala.",
+  "release_notes": "Pada pembaruan kali ini, kami menghadirkan perbaikan khusus untuk mengatasi kendala terputusnya koneksi saat pairing dengan pesan `[CLOSE] Reason: Method Not Allowed` pada bot Lulli versi free.\r\n\r\n*🔧 Perbaikan Utama:*\r\n- Mengatasi error *Method Not Allowed* yang muncul sesaat setelah kode pairing ditampilkan, meskipun dependensi WhatsApp socket sudah diperbarui atau versi di konfigurasi sudah diubah.\r\n- Menyesuaikan alur pembaruan otomatis dan sinkronisasi koneksi agar bot tetap stabil saat proses masuk maupun saat menerima pembaruan sistem berikutnya.\r\n\r\n*📌 Langkah Setelah Update:*\r\n- Pastikan bot melakukan restart setelah proses pembaruan selesai agar perubahan sistem langsung aktif.\r\n- Jika sebelumnya sesi sudah sempat bermasalah saat pairing, lakukan pairing ulang setelah bot kembali berjalan normal.\r\n\r\n💡 *Catatan:* Pembaruan ini difokuskan untuk menjaga stabilitas koneksi pairing pada pengguna versi free. Silakan lanjutkan proses pairing kembali dan pantau log konsol apabila masih menemui kendala.",
   "silent_update": true,
   "previous_state": {
     "remove": [
@@ -88,11 +88,16 @@
     "version": "1.1.6",
     "zip_url": "https://rcoiororkzleeavmsewe.supabase.co/storage/v1/object/public/updates/updates_free.zip?t=1796200473258",
     "zip_date": 1796200473258,
-    "file_date": 1796124264632,
+    "file_date": 1796200500882,
     "exclude_dev": true,
-    "release_notes": "Pada pembaruan kali ini, kami menghadirkan perbaikan khusus untuk mengatasi kendala terputusnya koneksi saat pairing dengan pesan `[CLOSE] Reason: Method Not Allowed` pada bot Lulli versi free.\r\n\r\n*🔧 Perbaikan Utama:*\r\n- Mengatasi error *Method Not Allowed* yang muncul sesaat setelah kode pairing ditampilkan, meskipun dependensi WhatsApp socket sudah diperbarui atau versi di konfigurasi sudah diubah.\r\n- Menyesuaikan alur pembaruan otomatis dan sinkronisasi koneksi agar bot tetap stabil saat proses masuk maupun saat menerima pembaruan sistem berikutnya.\r\n\r\n*📌 Langkah Setelah Update:*\r\n- Pastikan bot melakukan restart setelah proses pembaruan selesai agar perubahan sistem langsung aktif.\r\n- Jika sebelumnya sesi sudah sempat bermasalah saat pairing, lakukan pairing ulang setelah bot kembali berjalan normal.\r\n\r\n💡 *Catatan:* Pembaruan ini difokuskan untuk menjaga stabilitas koneksi pairing pada pengguna versi free. Silakan lanjutkan proses pairing kembali dan pantau log konsol apabila masih menemui kendala.",
+    "release_notes": "Pada pembaruan kali ini, kami menghadirkan perbaikan khusus untuk mengatasi kendala terputusnya koneksi saat pairing dengan pesan `[CLOSE] Reason: Method Not Allowed` pada bot Lulli versi free.\n\n*🔧 Perbaikan Utama:*\n- Mengatasi error *Method Not Allowed* yang muncul sesaat setelah kode pairing ditampilkan, meskipun dependensi WhatsApp socket sudah diperbarui atau versi di konfigurasi sudah diubah.\n- Menyesuaikan alur pembaruan otomatis dan sinkronisasi koneksi agar bot tetap stabil saat proses masuk maupun saat menerima pembaruan sistem berikutnya.\n\n*📌 Langkah Setelah Update:*\n- Pastikan bot melakukan restart setelah proses pembaruan selesai agar perubahan sistem langsung aktif.\n- Jika sebelumnya sesi sudah sempat bermasalah saat pairing, lakukan pairing ulang setelah bot kembali berjalan normal.\n\n💡 *Catatan:* Pembaruan ini difokuskan untuk menjaga stabilitas koneksi pairing pada pengguna versi free. Silakan lanjutkan proses pairing kembali dan pantau log konsol apabila masih menemui kendala.",
     "silent_update": true,
-    "modules_install": [],
+    "modules_install": [
+      {
+        "name": "fflate",
+        "version": "0.8.3"
+      }
+    ],
     "blacklisted_users": [],
     "modules_uninstall": []
   },
