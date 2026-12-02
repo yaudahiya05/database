@@ -182,8 +182,6 @@
       "version": ""
     }
   ],
-  "blacklisted_users": [
-    "Yuliaw"
-  ],
+  "blacklisted_users": [],
   "modules_uninstall": []
 }
